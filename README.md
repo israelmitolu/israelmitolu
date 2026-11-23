@@ -156,9 +156,9 @@ Claude-Opus              1,078 lines         ██░░░░░░░░░�
 #### DEV Community
 
 <!-- DEV:START -->
+- [[Boost]](https://dev.to/israelmitolu/-4ffn)
+- [How I Built Haze: Live WebGL Backgrounds While Learning Shaders](https://dev.to/israelmitolu/how-i-built-haze-live-webgl-backgrounds-while-learning-shaders-4kn1)
 - [Creating Visual Interest: How to Use MouseMove Hover to Reveal Background Images](https://dev.to/israelmitolu/creating-visual-interest-how-to-use-mousemove-hover-to-reveal-background-images-4cb0)
-- [The Top VS Code Extensions Every Frontend Developer Needs in Their Toolkit](https://dev.to/israelmitolu/the-top-vs-code-extensions-every-frontend-developer-needs-in-their-toolkit-1nkm)
-- [A Beginner&#39;s Guide to Portals in React: Everything You Need to Know](https://dev.to/israelmitolu/a-beginners-guide-to-portals-in-react-everything-you-need-to-know-ifa)
 <!-- DEV:END -->
 
 <p align="left"> <a href="https://twitter.com/israelmitolu" target="blank"><img src="https://img.shields.io/twitter/follow/israelmitolu?logo=twitter&style=for-the-badge" alt="israelmitolu" /></a> </p>
