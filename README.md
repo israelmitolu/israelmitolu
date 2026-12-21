@@ -156,9 +156,9 @@ Claude-Opus              1,078 lines         ██░░░░░░░░░�
 #### DEV Community
 
 <!-- DEV:START -->
+- [What&#39;s New in Haze v2](https://dev.to/israelmitolu/whats-new-in-haze-v2-3op8)
 - [[Boost]](https://dev.to/israelmitolu/-4ffn)
 - [How I Built Haze: Live WebGL Backgrounds While Learning Shaders](https://dev.to/israelmitolu/how-i-built-haze-live-webgl-backgrounds-while-learning-shaders-4kn1)
-- [Creating Visual Interest: How to Use MouseMove Hover to Reveal Background Images](https://dev.to/israelmitolu/creating-visual-interest-how-to-use-mousemove-hover-to-reveal-background-images-4cb0)
 <!-- DEV:END -->
 
 <p align="left"> <a href="https://twitter.com/israelmitolu" target="blank"><img src="https://img.shields.io/twitter/follow/israelmitolu?logo=twitter&style=for-the-badge" alt="israelmitolu" /></a> </p>
