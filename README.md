@@ -137,11 +137,11 @@ Claude-Opus              1,078 lines         ██░░░░░░░░░�
 #### Hashnode
 
 <!-- BLOG:START -->
+- [What&#39;s New in Haze v2](https://blog.mitolu.dev/whats-new-in-haze-v2)
 - [How I Built Haze: Live WebGL Backgrounds While Learning Shaders](https://blog.mitolu.dev/how-i-built-haze-live-webgl-backgrounds)
 - [2024: Beyond Grateful](https://blog.mitolu.dev/2024-beyond-grateful)
 - [2023: The Rollercoaster Ride](https://blog.mitolu.dev/2023-the-rollercoaster-ride)
 - [Getting Started With Web Scraping in Playwright](https://blog.mitolu.dev/getting-started-with-web-scraping-in-playwright)
-- [Creating Visual Interest: How to Use MouseMove Hover to Reveal Background Images](https://blog.mitolu.dev/creating-visual-interest-how-to-use-mousemove-hover-to-reveal-background-images)
 <!-- BLOG:END -->
 
 #### FreeCodeCamp
