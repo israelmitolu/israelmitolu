@@ -41,7 +41,7 @@ I'm a frontend engineer with 6+ years of experience, currently building 3D rende
   &nbsp;&nbsp;
   <img src="./assets/tech-figma.svg" height="32" title="Figma" alt="Figma" />
 </p>
-<br /> <br />
+<br />
 
 ### Latest posts 📘
 
