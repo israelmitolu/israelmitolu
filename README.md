@@ -92,10 +92,6 @@ JavaScript               1 hr 55 mins        ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 Linux                    23 hrs 25 mins      ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿   100.00 % 
 ```
 
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/israelmitolu/israelmitolu/main/assets/bar_graph.png)
-
 
  Last Updated on 26/12/2026 11:14:23 UTC
 <!--END_SECTION:waka-->
