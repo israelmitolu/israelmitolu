@@ -11,7 +11,7 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://linkedin.com/in/israeloyetunji"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><img src="./assets/link-linkedin-light.svg" height="28" alt="LinkedIn" /></picture></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://twitter.com/israelmitolu"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg" /><img src="./assets/link-x-light.svg" height="28" alt="Twitter / X" /></picture></a>
+  <a href="https://x.com/israelmitolu"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg" /><img src="./assets/link-x-light.svg" height="28" alt="Twitter / X" /></picture></a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:israelmitolu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><img src="./assets/link-email-light.svg" height="28" alt="Email" /></picture></a>
 </p>
@@ -41,6 +41,7 @@ I'm a frontend engineer with 6+ years of experience, currently building 3D rende
   &nbsp;&nbsp;
   <img src="./assets/tech-figma.svg" height="32" title="Figma" alt="Figma" />
 </p>
+<br /> <br />
 
 ### Latest posts 📘
 
