@@ -51,6 +51,7 @@ I'm a frontend engineer with 6+ years of experience, currently building 3D rende
 - [What&#39;s New in Haze v2](https://blog.mitolu.dev/whats-new-in-haze-v2)
 - [How I Built Haze: Live WebGL Backgrounds While Learning Shaders](https://blog.mitolu.dev/how-i-built-haze-live-webgl-backgrounds)
 - [2024: Beyond Grateful](https://blog.mitolu.dev/2024-beyond-grateful)
+- [2023: The Rollercoaster Ride](https://blog.mitolu.dev/2023-the-rollercoaster-ride)
 <!-- BLOG:END -->
 
 **On freeCodeCamp**
